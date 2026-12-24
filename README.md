@@ -18,6 +18,8 @@ The Gunn oscillator is base on negative differential conductivity effect in bulk
 
 
 ## Procedure:
+<img width="942" height="586" alt="image" src="https://github.com/user-attachments/assets/a7527a1c-ac31-4ea3-aecf-7cd9d25e516f" />
+<img width="942" height="581" alt="image" src="https://github.com/user-attachments/assets/f62dca3d-5d77-42b3-9ae1-6a29d9a0b8bc" />
 
 Set the components and equipments as shown in figure above.
 Initially set the variable attenuator for maximum attenuation.
@@ -57,3 +59,5 @@ Note: After tuning the Gunn source, the procedure for VSWR & Impedance measureme
 • Check the connections before switching on the kit. • Connections should be done properly. • Observation should be taken properly.
 
 ## Result:
+<img width="942" height="581" alt="image" src="https://github.com/user-attachments/assets/ad84e02c-55b7-42d8-90c3-aae79f020476" />
+
